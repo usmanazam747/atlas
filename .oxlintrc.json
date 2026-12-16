@@ -1,0 +1,3 @@
+{
+  "ignorePatterns": ["dist", "supabase/.temp", "src/lib/database.types.ts", "test-results", "playwright-report"]
+}
