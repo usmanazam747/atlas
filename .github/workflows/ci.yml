@@ -24,6 +24,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: pnpm }
       - uses: supabase/setup-cli@v1
+        with: { version: 2.119.0 }
       - run: pnpm install --frozen-lockfile
       - run: supabase start
       - name: Write .env.local from the local stack
